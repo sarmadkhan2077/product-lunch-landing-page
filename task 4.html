@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CortexisTaskMaster — Launch</title>
+
+  <link rel="stylesheet" href="task 4.css">
+</head>
+<body>
+  <div class="container" role="main">
+    <header class="hero" aria-label="Hero">
+      <div>
+        <div class="brand">
+          <span class="logo" aria-hidden="true">CT</span>
+          <div>
+            <div style="font-weight:600">Cortexis</div>
+            <div style="font-size:.85rem;color:var(--muted)">TaskMaster • smarter work</div>
+          </div>
+        </div>
+
+        <h1 class="headline">Focus less on planning. Finish more.</h1>
+        <p class="sub">CortexisTaskMaster helps teams plan, prioritize and finish work faster — with AI-backed suggestions, one-click scheduling and smart reminders.</p>
+
+        <div class="cta-row">
+          <button class="btn" onclick="scrollToSection('features')">Try Demo — Free</button>
+          <button class="btn secondary" onclick="scrollToSection('final-cta')">See Pricing</button>
+        </div>
+
+        <div class="note">
+          <strong>Early access:</strong> limited seats for the first 1,000 signups.
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-card">
+          <div class="hero-meta">
+            <div style="flex:1">
+              <div style="font-weight:700">Today</div>
+              <div style="color:var(--muted);font-size:.85rem">Plan your day in 60 seconds</div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-weight:700">95%</div>
+              <div style="color:var(--muted);font-size:.85rem">on-time completion</div>
+            </div>
+          </div>
+
+          <div style="height:10px"></div>
+
+          <div class="hero-boxes">
+            <div>
+              <div style="font-weight:700">Inbox</div>
+              <div style="color:var(--muted);font-size:.85rem">3 tasks — priority: high</div>
+            </div>
+            <div>
+              <div style="font-weight:700">Focus Block</div>
+              <div style="color:var(--muted);font-size:.85rem">25 min • Deep work</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="features" class="features" aria-labelledby="features-heading">
+      <h2 id="features-heading">Features</h2>
+      <div class="feature-grid" role="list">
+        <article class="card" role="listitem" aria-label="AI Suggestions">
+          <div class="feature-title">AI Task Suggestions</div>
+          <p class="feature-desc">Auto-suggests next actions based on your project goals — reduce planning friction and focus on finishing.</p>
+        </article>
+        <article class="card" role="listitem" aria-label="Smart Scheduling">
+          <div class="feature-title">Smart Scheduling</div>
+          <p class="feature-desc">One-click scheduling that respects your calendar and productivity rhythms.</p>
+        </article>
+        <article class="card" role="listitem" aria-label="Team Sync">
+          <div class="feature-title">Team Sync</div>
+          <p class="feature-desc">Easy sharing, synced task updates and contextual comments — keep everyone aligned.</p>
+        </article>
+      </div>
+
+      <div class="testimonial">
+        <div class="avatar" aria-hidden="true">AJ</div>
+        <div>
+          <div style="font-weight:700">Sarmad K. Product Manager</div>
+          <p class="quote">"CortexisTaskMaster shrank our weekly planning by half — the AI suggestions are startlingly good."</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="final-cta" class="final-cta" aria-label="Get started">
+      <p>Ready to ship more, plan less?</p>
+      <button class="btn" onclick="alert('Demo request submitted!')">Try Demo — Free</button>
+      <div class="note" style="margin-top:10px">
+        <strong>Early access:</strong> limited seats for the first 1,000 signups. 
+      </div>
+    </section>
+  </div>
+  
